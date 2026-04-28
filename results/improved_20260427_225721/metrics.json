@@ -1,0 +1,17 @@
+{
+  "model": "improved",
+  "epochs_requested": 3,
+  "epochs_ran": 3,
+  "batch_size": 128,
+  "train_samples": 45000,
+  "validation_samples": 5000,
+  "test_samples": 10000,
+  "learning_rate": 0.001,
+  "final_train_accuracy": 0.6074000000953674,
+  "final_validation_accuracy": 0.6037999987602234,
+  "best_validation_accuracy": 0.6037999987602234,
+  "best_epoch": 3,
+  "test_loss": 1.479331135749817,
+  "test_accuracy": 0.5989000201225281,
+  "overfitting_gap": 0.003600001335144043
+}

@@ -1,0 +1,14 @@
+{
+  "model": "baseline",
+  "epochs_requested": 3,
+  "epochs_ran": 3,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "final_train_accuracy": 0.6733555793762207,
+  "final_validation_accuracy": 0.6669999957084656,
+  "best_validation_accuracy": 0.6669999957084656,
+  "best_epoch": 3,
+  "test_loss": 0.9492278099060059,
+  "test_accuracy": 0.6747000217437744,
+  "overfitting_gap": 0.006355583667755127
+}

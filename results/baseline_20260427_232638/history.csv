@@ -1,0 +1,2 @@
+epoch,accuracy,loss,val_accuracy,val_loss
+1,0.09375,2.2923412322998047,0.0625,2.3898184299468994

@@ -1,0 +1,41 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local tooling
+.venv/
+.uv-cache/
+.uv-python/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# TensorFlow/Keras and plotting caches
+.keras/
+.matplotlib/
+.tmp/
+
+# Training artifacts
+results/**
+!results/
+!results/summary.csv
+!results/*/
+!results/*/metrics.json
+!results/*/history.csv
+!results/*/model_summary.txt
+!results/*/learning_curves.png
+*.keras
+*.h5
+
+# Notebook, editor, and OS noise
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
